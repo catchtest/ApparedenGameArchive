@@ -4,15 +4,15 @@
 
 《**天晴傳－伏龍之章**》（日文原名：**あっぱれ伝 ～伏龍の章～**；英文譯名：Appareden: The Sacrosanct Dragon）中文遊戲資料與攻略整理，收錄通關流程、劇情對話、角色、地圖、商店、敵人、道具、裝備、法術、遊戲公式與圖片，並提供線上存檔修改器。
 
-瀏覽網站：**[天晴傳 遊戲資料站](https://catchtest.github.io/ApparedenGameArchive/)**
+瀏覽網站：[繁體中文](https://catchtest.github.io/ApparedenGameArchive/) · [日本語](https://catchtest.github.io/ApparedenGameArchive/ja/) · [English](https://catchtest.github.io/ApparedenGameArchive/en/)
 
 ## 遊戲簡介
 
 《天晴傳－伏龍之章》是日本 **TGL（Technical Group Laboratory）** 開發的回合制角色扮演遊戲，日文原版平台為 **NEC PC-9801**，繁體中文 DOS 版由 **松崗電腦** 代理發行。
 
-本資料站以繁體中文 DOS 版的遊戲內容為主，整理幻斗與夥伴的冒險流程、各地事件及戰鬥資料，方便初次遊玩時查詢攻略，也供重溫劇情、比較角色能力與研究遊戲規則使用。
+三個語系共用 DOS 版的資料、地圖、畫面和劇情播放器。日文與英文版提供翻譯後的介面、攻略與資料說明，並按場景和訊息編號載入 PC-9801 原版劇情及 NPC 台詞。存檔修改器支援 DOS 版存檔。英文遊戲譯文由 [46 OkuMen](https://46okumen.com/projects/appareden-fukuryuu-no-shou/) 製作。
 
-## 網站內容
+## 繁體中文 DOS 版內容
 
 - **流程與劇情**：依通關順序整理必經地點、迷宮路線、對話對象、任務物品取得與交付、隊員加入離隊及必要戰鬥；可配合地圖逐段閱讀主線對話。
 - **主角與角色**：加入事件、初始能力、專屬技能、可用裝備、可習得法術，以及人物頭像與動作圖片。
