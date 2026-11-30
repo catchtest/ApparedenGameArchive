@@ -1,11 +1,54 @@
-<!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<base href="../"><title>あっぱれ伝 ～伏龍の章～</title>
-<meta name="description" content="PC-9801版の台詞、マップ、登場人物、道具、画像を原作データから収録しています。">
-<link rel="canonical" href="https://catchtest.github.io/ApparedenGameArchive/ja/"><link rel="alternate" hreflang="zh-Hant" href="https://catchtest.github.io/ApparedenGameArchive/"><link rel="alternate" hreflang="ja" href="https://catchtest.github.io/ApparedenGameArchive/ja/"><link rel="alternate" hreflang="en" href="https://catchtest.github.io/ApparedenGameArchive/en/">
-<link rel="icon" href="data:,"><link rel="stylesheet" href="assets/languages.css?v=5656590ae0ac">
-<link rel="stylesheet" href="assets/pc98.css?v=a8bab38b64b2"><script defer src="assets/pc98.js?v=5b1a6d4c7c25"></script></head>
-<body><header class="archive-header"><a class="archive-brand" href="ja/">あっぱれ伝 ゲーム資料館</a>
-<nav class="archive-nav" aria-label="資料館のナビゲーション"><a href="ja/" aria-current="page">ホーム</a><a href="ja/flow/">シナリオ・台詞</a><a href="ja/maps/">マップ</a><a href="ja/protagonists/">登場人物</a><a href="ja/enemies/">敵キャラクター</a><a href="ja/equipment/">装備</a><a href="ja/items/">道具</a><a href="ja/spells/">法術</a><a href="ja/gallery/">ギャラリー</a></nav><details class="site-languages"><summary aria-label="サイトの言語">日本語</summary><nav aria-label="サイトの言語"><a href="./" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="./ja/" lang="ja" hreflang="ja" aria-current="page">日本語</a><a href="./en/" lang="en" hreflang="en">English</a></nav></details></header>
-<main><h1>あっぱれ伝 ～伏龍の章～</h1><p class="archive-intro">PC-9801版の台詞、マップ、登場人物、道具、画像を原作データから収録しています。</p>
-<figure class="archive-title"><img src="assets/pc98/3bccf319f4070f3357ff781466be65bd2a670762229d7338ece95947452503ea.webp" width="640" height="400" alt="あっぱれ伝 ～伏龍の章～"></figure><ul class="archive-links"><li><a href="ja/flow/">シナリオ・台詞</a><span>本編を章順にたどり、各場面の台詞を原文で読めます。</span></li><li><a href="ja/maps/">マップ</a><span>PC-9801版のマップとタイル画像から描画したフィールドと各シーンです。</span></li><li><a href="ja/protagonists/">登場人物</a><span>ゲーム内で使われる主要人物の名前と顔グラフィックです。</span></li><li><a href="ja/enemies/">敵キャラクター</a><span>PC-9801版の戦闘データに登録されている敵の名前です。</span></li><li><a href="ja/equipment/">装備</a><span>PC-9801版の装備データから読み取った一覧です。</span></li><li><a href="ja/items/">道具</a><span>ゲーム内の道具と原文の説明です。</span></li><li><a href="ja/spells/">法術</a><span>ゲーム内の法術と原文の説明です。</span></li><li><a href="ja/gallery/">ギャラリー</a><span>PC-9801版のGEMファイルから展開した画像です。</span></li></ul></main></body></html>
+<!DOCTYPE html>
+
+<html class="" lang="ja"><head><base href=".././"/><script>document.documentElement.classList.add("js")</script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script id="route-bootstrap">
+if(/\/maps\/(?:index\.html)?$/.test(location.pathname)){
+ const marker='#main-story=',fromURL=location.hash.startsWith(marker),key='appareden-spa-v1-main-story-pending';
+ let pending;
+ try{pending=JSON.parse(fromURL?decodeURIComponent(location.hash.slice(marker.length)):sessionStorage.getItem(key)||'null')}catch{}
+ // Consume even invalid requests before loading data, so reload/back stays passive.
+ if(fromURL){try{history.replaceState(history.state,'',location.href.split('#')[0])}catch{}}
+ try{sessionStorage.removeItem(key)}catch{}
+ if(pending&&(fromURL||pending.url===location.href)&&typeof pending.version==='string'&&
+    Number.isInteger(pending.beat)&&pending.beat>=0&&Number.isInteger(pending.line)&&pending.line>=0&&typeof pending.showIntro==='boolean'){
+  window.APPARE_STORY_PENDING=pending;
+  document.documentElement.classList.add('opening-handoff');
+ }
+}
+</script>
+<title>あっぱれ伝 ～伏龍の章～ ゲーム資料館</title><link href="data:," rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Math&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Boku&amp;display=swap&amp;text=%E5%A4%A9%E6%99%B4%E5%82%B3%E9%81%8A%E6%88%B2%E8%B3%87%E6%96%99%E7%AB%99" rel="stylesheet"/>
+<link href="assets/components.css?v=e4fc1bd01d8f" rel="stylesheet"/><link href="assets/site.css?v=661c8707034a" rel="stylesheet"/>
+<meta content="『あっぱれ伝 ～伏龍の章～』の登場人物、物語、マップを調べられます。店の品ぞろえ、装備の入手先、法術、ゲームの計算式も掲載しています。" name="description"/><meta content="index,follow" name="robots"/><link href="https://catchtest.github.io/ApparedenGameArchive/ja/" rel="canonical"/><meta content="あっぱれ伝 ～伏龍の章～ ゲーム資料館" property="og:title"/><meta content="『あっぱれ伝 ～伏龍の章～』の登場人物、物語、マップを調べられます。店の品ぞろえ、装備の入手先、法術、ゲームの計算式も掲載しています。" property="og:description"/><meta content="https://catchtest.github.io/ApparedenGameArchive/ja/" property="og:url"/><meta content="website" property="og:type"/><meta content="ja_JP" property="og:locale"/><meta content="天晴傳－伏龍之章 遊戲資料站" property="og:site_name"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"あっぱれ伝 ～伏龍の章～ ゲーム資料館","description":"『あっぱれ伝 ～伏龍の章～』の登場人物、物語、マップを調べられます。店の品ぞろえ、装備の入手先、法術、ゲームの計算式も掲載しています。","url":"https://catchtest.github.io/ApparedenGameArchive/ja/","inLanguage":"ja","isPartOf":{"@type":"WebSite","name":"あっぱれ伝 ～伏龍の章～ ゲーム資料館"}}</script><link href="./assets/languages.css?v=2a0b6bcb1824" rel="stylesheet"/><script defer="" src="./assets/language-links.js?v=ddd3ceffdad1"></script><script defer="" src="./assets/terms/ja.js?v=9232a614b074"></script><script defer="" src="./assets/terms/common.js?v=713e775b390f"></script><link href="https://catchtest.github.io/ApparedenGameArchive/" hreflang="zh-Hant" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/ja/" hreflang="ja" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/en/" hreflang="en" rel="alternate"/></head>
+<body class="home-mode">
+<div class="app">
+<aside id="sidebar">
+<button aria-controls="sidebar" aria-expanded="true" aria-label="サイドバーを閉じる" class="sidebar-toggle" id="toggle-sidebar" title="サイドバーを閉じる">‹</button>
+<a aria-label="ホームに戻る" class="brand" href="ja/"><strong>あっぱれ伝</strong><span>ゲーム資料館</span></a>
+<dl class="home-sidebar-info" id="home-info">
+<dt>原題</dt><dd>あっぱれ伝 ～伏龍の章～</dd>
+<dt>開発元</dt><dd>TGL（Technical Group Laboratory）</dd>
+<dt>発売日</dt><dd>1995年12月8日</dd>
+<dt>オリジナル版の機種</dt><dd>NEC PC-9801</dd>
+<dt>ジャンル</dt><dd>ターン制RPG</dd>
+<dt>繁体字中国語版</dt><dd>1997年1月15日 · DOS</dd>
+<dt>中国語版発売元</dt><dd>松崗電腦</dd>
+<dt>サイト制作</dt><dd>蕭雲</dd>
+</dl>
+<nav aria-label="カテゴリー" hidden="" id="side-filters"></nav>
+</aside>
+<div class="workspace">
+<header class="top-banner"><nav aria-label="メインメニュー" id="main-nav"><a aria-current="false" class="static-link" href="ja/flow/">攻略チャート</a><a aria-current="false" class="static-link" href="ja/maps/">マップ</a><a aria-current="false" class="static-link" href="ja/protagonists/">主要キャラクター</a><a aria-current="false" class="static-link" href="ja/enemies/">敵</a><a aria-current="false" class="static-link" href="ja/equipment/">装備</a><a aria-current="false" class="static-link" href="ja/items/">アイテム</a><a aria-current="false" class="static-link" href="ja/shops/">店</a><a aria-current="false" class="static-link" href="ja/spells/">法術</a><a aria-current="false" class="static-link" href="ja/formula/">計算式</a><a aria-current="false" class="static-link" href="ja/gallery/">ギャラリー</a><a aria-current="false" class="static-link" href="ja/bugs/">不具合</a><a aria-current="false" class="static-link" href="ja/save-editor/">セーブデータ編集</a></nav><details class="site-languages"><summary aria-label="サイトの言語" lang="ja"><svg aria-hidden="true" fill="none" focusable="false" height="16" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span lang="ja">日本語</span></summary><nav aria-label="サイトの言語" lang="ja"><a href="./" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a aria-current="page" href="./ja/" hreflang="ja" lang="ja">日本語</a><a href="./en/" hreflang="en" lang="en">English</a></nav></details></header>
+<div class="page-heading"><div class="heading-copy"><h1 id="page-title">ホーム</h1><nav aria-label="コンテンツのタブ" hidden="" id="tabs"></nav></div><div class="quick-search" hidden="" id="quick-search"><input aria-label="クイック検索" class="requires-js" id="query" placeholder="クイック検索" type="search"/><button aria-label="検索をクリア" hidden="" id="clear-query" title="検索をクリア" type="button">×</button></div></div>
+<div class="toolbar" hidden=""><select aria-label="カテゴリー絞り込み" class="requires-js" id="filter"></select><select aria-label="1ページの表示件数" class="requires-js" id="size"><option value="48">1ページに48件</option><option selected="" value="96">1ページに96件</option><option value="192">1ページに192件</option></select><span id="status" role="status"></span></div>
+<noscript>此頁已提供靜態內容；啟用 JavaScript 可使用搜尋、篩選、圖片放大與詳細資訊。</noscript><main aria-label="資料の内容" data-kind="home" id="content" tabindex="-1"><section class="home-panel"><div class="home-hero"><div class="home-picture"><img alt="あっぱれ伝の原版タイトル画面" class="home-scene" decoding="async" loading="eager" src="assets/media/images/ORTITLE.webp"/><p class="home-subtitle">ゲーム資料館</p></div><nav aria-label="ゲームメニュー" class="home-game-menu"><button class="home-story-option home-start-game" data-story-choice="start" type="button">ゲーム開始</button><button class="home-story-option home-continue-game" data-story-choice="resume" type="button">続きから</button></nav></div></section></main>
+<footer hidden=""><div aria-label="ページ番号" id="pages"></div><label>に移動 <input aria-label="ページへ移動" class="requires-js" id="jump" min="1" type="number"/> ページ</label></footer>
+</div>
+</div>
+<div hidden="" id="runtime-error" role="alert"></div>
+<script id="static-page-route">window.PAGE_ROUTE={"section":"首頁"};</script><script defer="" src="assets/nav-scrollbar.js?v=c7f1723bc366"></script><script data-appare-loader="" defer="" src="assets/loader.js?v=ef20109611a0"></script>
+</body></html>

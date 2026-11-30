@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><base href="../../save-editor/"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Save Editor | Appareden Game Archive</title>
+<meta content="Online Appareden save editor for APPARE01.SAV through APPARE08.SAV. Edit five party slots, character levels, HP/MP, stats, learned spells and skills, money, inventory, equipment, and map coordinates." name="description"/>
+<link href="data:," rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="../assets/components.css?v=e4fc1bd01d8f" rel="stylesheet"/>
+<link href="../assets/site.css?v=661c8707034a" rel="stylesheet"/>
+<link href="save_editor.css?v=9f44fc633ac1" rel="stylesheet"/>
+<link href="../assets/languages.css?v=2a0b6bcb1824" rel="stylesheet"/><script defer="" src="../assets/language-links.js?v=ddd3ceffdad1"></script><script defer="" src="../assets/terms/en.js?v=51c79369253c"></script><script defer="" src="../assets/terms/common.js?v=713e775b390f"></script><link href="https://catchtest.github.io/ApparedenGameArchive/en/save-editor/" rel="canonical"/><link href="https://catchtest.github.io/ApparedenGameArchive/save-editor/" hreflang="zh-Hant" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/ja/save-editor/" hreflang="ja" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/en/save-editor/" hreflang="en" rel="alternate"/></head>
+<body class="save-editor-mode sidebar-hidden">
+<div class="app">
+<div class="workspace">
+<header class="top-banner">
+<nav aria-label="Main Navigation" id="main-nav">
+<a class="static-link" href="../en/flow/">Walkthrough</a>
+<a class="static-link" href="../en/protagonists/">Main Characters</a>
+<a class="static-link" href="../en/maps/">Maps</a>
+<a class="static-link" href="../en/shops/">Shops</a>
+<a class="static-link" href="../en/enemies/">Enemies</a>
+<a class="static-link" href="../en/items/">Items</a>
+<a class="static-link" href="../en/equipment/">Equipment</a>
+<a class="static-link" href="../en/spells/">Zen Spells</a>
+<a class="static-link" href="../en/formula/">Formulas</a>
+<a class="static-link" href="../en/gallery/">Gallery</a>
+<a class="static-link" href="../en/bugs/">Bugs</a>
+<a aria-current="page" class="static-link active" href="../en/save-editor/">Save Editor</a>
+</nav>
+<details class="site-languages"><summary aria-label="Site language" lang="en"><svg aria-hidden="true" fill="none" focusable="false" height="16" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span lang="en">English</span></summary><nav aria-label="Site language" lang="en"><a href="../save-editor/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="../ja/save-editor/" hreflang="ja" lang="ja">日本語</a><a aria-current="page" href="../en/save-editor/" hreflang="en" lang="en">English</a></nav></details></header>
+<div class="page-heading"><div class="heading-copy"><h1 id="page-title">Save Editor</h1><div aria-label="Editing Category" class="se-nav-tabs" hidden="" id="main-tabs" role="tablist"><button aria-controls="editor-characters" aria-selected="true" class="se-tab-btn active" data-tab="characters" id="tab-characters" role="tab" type="button">Edit Characters</button><button aria-controls="editor-inventory" aria-selected="false" class="se-tab-btn" data-tab="inventory" id="tab-inventory" role="tab" type="button">Edit Items</button><button aria-controls="editor-story" aria-selected="false" class="se-tab-btn" data-tab="story" id="tab-story" role="tab" type="button">Edit Story Progress</button></div></div></div>
+<main class="save-editor-container" id="content" tabindex="-1">
+<input accept=".sav,.SAV" hidden="" id="se-file-input" type="file"/>
+<input accept=".json,.JSON" hidden="" id="se-json-input" type="file"/>
+<section aria-label="Save File Actions" class="se-file-banner">
+<div class="se-file-info">
+<button id="se-dropzone" type="button">Load SAV File</button>
+<span id="edit-status" role="status">No Save Loaded</span></div>
+<div class="se-file-actions">
+<label for="export-filename-select">Saved Location</label>
+<select id="export-filename-select"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select>
+<button class="se-btn-primary" disabled="" id="btn-export-sav" type="button">Export SAV</button>
+<details class="se-json-menu">
+<summary>More</summary>
+<div class="se-actions"><button disabled="" id="btn-export-json" type="button">Export JSON</button><button id="btn-import-json" type="button">Import JSON</button><button id="btn-load-sample" type="button">Load Sample Save</button><button disabled="" id="btn-reset-save" type="button">Revert to Loaded Data</button></div>
+</details>
+</div>
+</section>
+<div class="se-empty" id="editor-empty">Load a save file or open the sample save to see the editable fields.</div>
+<div hidden="" id="tab-panels"><section aria-labelledby="tab-characters" class="se-roster" data-editor-panel="characters" id="editor-characters" role="tabpanel"><div class="se-actions se-mode-tools"><button id="btn-heal-all" type="button">Heal and Revive All</button><button id="btn-god-mode" title="Lv. 99, 9999 HP and MP, 999 stats, all usable skills learned, plus extra money and restoratives." type="button">Max Out the Entire Party</button></div>
+<div aria-label="Select Party Member" class="se-slot-selector" id="se-slot-selector"></div>
+<div class="se-position-summary"><span id="location-summary"></span><button id="btn-edit-location" type="button">Edit Location</button></div>
+</section>
+<section aria-labelledby="tab-inventory" class="se-inventory" data-editor-panel="inventory" hidden="" id="editor-inventory" role="tabpanel"><div class="se-macro-bar">
+<label class="se-gold" for="se-gold-input">Money on Hand <input id="se-gold-input" max="9999999" min="0" step="1" type="number"/> Gold</label>
+<div class="se-actions">
+<button id="btn-max-gold" type="button">Money: 9,999,999</button>
+<button id="btn-fill-potions" type="button">99 of Each Restorative and Fruit</button>
+</div>
+</div><div class="se-items-filter-bar"><label for="inventory-kind">Item Category</label><select id="inventory-kind"><option value="items">Items</option><option value="equips">Equipment</option></select></div>
+<section id="panel-items">
+<div class="se-items-filter-bar">
+<input aria-label="Search Items" class="se-search-input" id="item-search" placeholder="Search Item Names or Descriptions" type="search"/>
+<select aria-label="Item Categories" id="item-category-filter"><option value="">All Categories</option><option value="回復">Healing</option><option value="支援">Support</option><option value="攻擊">Attack</option><option value="移動">Movement</option><option value="特殊">Special</option></select>
+<span class="se-muted" id="item-results" role="status"></span>
+<div class="se-actions"><button onclick="window.fillAllItems(99)" type="button">Set All to 99</button><button onclick="window.fillAllItems(0)" type="button">Clear All</button></div></div>
+<div class="se-items-grid" id="items-container"></div>
+</section>
+<section hidden="" id="panel-equips">
+<div class="se-items-filter-bar">
+<input aria-label="Search Equipment" class="se-search-input" id="equip-search" placeholder="Search Equipment by Name" type="search"/>
+<select aria-label="Equipment Slot" id="equip-slot-filter"><option value="">All Slots</option><option value="武器">Weapons</option><option value="防具">Armor</option><option value="足袋">Tabi</option><option value="頭巾">Headwear</option><option value="護手">Bracers</option><option value="御守">Charms</option></select>
+<span class="se-muted" id="equip-results" role="status"></span>
+</div>
+<div class="se-items-grid" id="equips-container"></div>
+</section>
+</section>
+<section aria-labelledby="tab-story" class="se-story-card" data-editor-panel="story" hidden="" id="editor-story" role="tabpanel">
+<h3 class="acquisition-sources-title">Story Chapter</h3>
+<div class="se-actions se-story-choice"><label for="se-story-chapter">Jump to Chapter</label><select id="se-story-chapter"><option selected="" value="">Keep As Is</option></select><button class="se-btn-primary" disabled="" id="btn-apply-story" type="button">Apply Chapter Progress</button></div>
+<p class="se-muted se-story-note">Applying this changes story progress, the party, story items, and the current location. Existing characters keep their stats and equipment. Missing members join with their original starting data. Money, restoratives, and other equipment remain in the inventory.</p>
+<div aria-live="polite" id="se-story-preview"></div>
+<p id="se-story-status" role="status"></p>
+</section>
+</div>
+</main>
+</div>
+</div>
+<dialog aria-labelledby="drawer-title" class="se-drawer acquisition-body" id="se-character-drawer">
+<div class="se-drawer-header">
+<span aria-hidden="true" class="se-face" id="drawer-portrait"></span>
+<div><h2 id="drawer-title">Character Editing</h2><p class="se-muted" id="drawer-subtitle"></p></div>
+<button aria-label="Close" id="btn-close-drawer" title="Close" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<div aria-label="Character Editing Category" class="se-nav-tabs" id="drawer-tabs" role="tablist">
+<button aria-selected="true" class="se-detail-tab active" data-edit-page="stats" role="tab" type="button">Base Stats</button>
+<button aria-selected="false" class="se-detail-tab" data-edit-page="equipment" role="tab" type="button">Equipment</button>
+<button aria-selected="false" class="se-detail-tab" data-edit-page="spells" role="tab" type="button">Zen Spells and Skills</button>
+</div>
+<section aria-label="Character Fields" id="panel-party">
+<section class="se-section" data-edit-group="stats">
+<div class="se-section-heading"><h3 class="acquisition-sources-title">Characters and Life</h3><div class="se-actions"><button id="btn-slot-heal" type="button">Heal and Revive</button><button id="btn-slot-max-stats" type="button">Max Level and Stats</button></div></div>
+<div class="se-actions">Current Status:<span id="char-status"></span><button id="btn-slot-clear-status" type="button">Remove Status Ailments</button></div>
+<div class="se-input-row"><div class="se-form-group acquisition-fact"><label for="char-level">Spirit Rank (Level)</label><input class="se-input" id="char-level" max="99" min="1" required="" step="1" title="Changing the level sets karma to that level’s threshold." type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-karma">Karma</label><input class="se-input" id="char-karma" max="2132453" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-hp">Current HP</label><input class="se-input" id="char-hp" max="9999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-max-hp">Max HP</label><input class="se-input" id="char-max-hp" max="9999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-mp">Current MP</label><input class="se-input" id="char-mp" max="9999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-max-mp">Max MP</label><input class="se-input" id="char-max-mp" max="9999" min="0" required="" step="1" type="number"/></div></div><div aria-live="polite" class="se-input-row" id="char-derived-stats"><div class="acquisition-fact"><span>Attack Power</span><output id="char-attack"></output></div><div class="acquisition-fact"><span>Defense</span><output id="char-defense"></output></div><div class="acquisition-fact"><span>Spell Defense</span><output id="char-magic-defense"></output></div></div>
+</section>
+<section class="se-section" data-edit-group="stats">
+<div class="se-section-heading"><h3 class="acquisition-sources-title">Stats</h3></div>
+<div class="se-input-row"><div class="se-form-group acquisition-fact"><label for="char-str">Strength</label><input class="se-input" id="char-str" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-tough">Strength</label><input class="se-input" id="char-tough" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-wis">Wisdom</label><input class="se-input" id="char-wis" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-vigor">Spirit</label><input class="se-input" id="char-vigor" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-agi">Speed</label><input class="se-input" id="char-agi" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-luck">Luck</label><input class="se-input" id="char-luck" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-learning" title="Determining whether to learn new spells when upgrading is different from level and intelligence.">Spell Learning Ability</label><input class="se-input" id="char-learning" max="999" min="0" required="" step="1" type="number"/></div></div>
+</section>
+<section class="se-section" data-edit-group="stats"><h3 class="acquisition-sources-title">Permanent Item Bonuses</h3>
+<div class="se-input-row"><div class="se-form-group acquisition-fact"><label for="char-bonus-hp">Life Apple · Physical strength</label><input class="se-input" id="char-bonus-hp" max="9999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-bonus-mp">Wisdom Apple · Mana</label><input class="se-input" id="char-bonus-mp" max="9999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-bonus-str">Dragon Bone · Wrist strength</label><input class="se-input" id="char-bonus-str" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-bonus-agi">Qilin Bone · Speed</label><input class="se-input" id="char-bonus-agi" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-bonus-wis">Bai Ze Bone · Zhili</label><input class="se-input" id="char-bonus-wis" max="999" min="0" required="" step="1" type="number"/></div></div>
+</section>
+<section class="se-section" data-edit-group="equipment" hidden="">
+<div class="se-section-heading"><h3 class="acquisition-sources-title">Current Equipment</h3></div>
+<div class="se-equipment-grid" id="slot-equip-container"></div>
+</section>
+<section class="se-section" data-edit-group="spells" hidden="">
+<div class="se-section-heading"><h3 class="acquisition-sources-title">Zen Spells and Skills</h3><div class="se-actions"><button id="btn-learn-all-spells" type="button">Learn All Available Skills</button><button id="btn-clear-all-spells" type="button">Clear All Available Skills</button></div></div>
+<div id="slot-spells-container"></div>
+</section>
+</section>
+<section aria-label="Location Fields" hidden="" id="panel-location">
+<div class="se-section-heading"><h3 class="acquisition-sources-title">Map and Coordinates</h3></div>
+<div class="se-form-group"><label for="se-teleport-select">Select Location</label><select class="se-select" id="se-teleport-select"></select></div>
+<button id="btn-pick-map-position" type="button">Choose Location on Map</button>
+<p class="se-muted">Change the current location without altering story progress.</p>
+<details class="se-advanced"><summary class="acquisition-sources-title">Advanced Coordinates</summary><div class="se-location-grid"><div class="se-form-group acquisition-fact"><label for="loc-map-id">Map ID</label><input class="se-input" id="loc-map-id" max="65535" min="0" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="loc-tileset">Scene Mode</label><input class="se-input" id="loc-tileset" max="65535" min="0" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="loc-x">X Coordinate</label><input class="se-input" id="loc-x" max="65535" min="0" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="loc-y">Y Coordinate</label><input class="se-input" id="loc-y" max="65535" min="0" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="loc-direction">Facing Tile Code</label><input class="se-input" id="loc-direction" max="65535" min="0" step="1" type="number"/></div></div></details>
+</section>
+</dialog>
+<dialog aria-labelledby="se-map-picker-title" class="se-map-picker" id="se-map-picker">
+<div class="se-map-picker-header"><h2 id="se-map-picker-title">Select Location</h2><button aria-label="Close" id="btn-close-map-picker" title="Close" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24" width="24"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<div class="se-map-picker-controls"><label class="se-map-picker-field" for="se-map-select">Location<select id="se-map-select"></select></label><label class="se-map-picker-field" for="se-map-facing">Facing<select id="se-map-facing"><option value="10">Down</option><option value="1">Up</option><option value="7">Left</option><option value="4">Right</option></select></label><div class="se-map-picker-actions"><output aria-live="polite" id="se-map-feedback">Click the map to select a location.</output><button class="se-btn-primary" disabled="" id="btn-apply-map-position" type="button">Apply Location</button></div></div>
+<div class="se-map-picker-viewport"><button aria-label="Click the map to set the location, then use the arrow keys to fine-tune it." id="se-map-canvas" type="button"><img alt="" decoding="async" id="se-map-image" loading="lazy"/><span hidden="" id="se-map-position"></span></button></div>
+</dialog>
+<template id="inventory-card">
+<div class="se-item-card">
+<div class="se-item-info">
+<div class="se-item-name"><span></span><span class="se-item-tag"></span></div>
+<div class="se-item-desc"></div>
+</div>
+<div class="se-item-control" role="group">
+<button type="button">-</button>
+<input class="se-input se-item-input" max="99" min="0" type="number"/>
+<button type="button">+</button>
+<button title="Set to 99" type="button">99</button>
+</div>
+</div>
+</template>
+<script src="editor-data.js?v=d5d82934c162"></script>
+<script src="../assets/nav-scrollbar.js?v=c7f1723bc366"></script>
+<script src="../assets/records.js?v=3ac1ecb47bb9"></script>
+<script src="save_editor.js?v=2b1d0730d1ad"></script>
+</body>
+</html>

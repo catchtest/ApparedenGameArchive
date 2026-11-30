@@ -1,11 +1,54 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<base href="../"><title>Appareden: The Sacrosanct Dragon</title>
-<meta name="description" content="Explore dialogue, maps, characters, items, and artwork extracted from the PC-9801 game with the 46 OkuMen English patch.">
-<link rel="canonical" href="https://catchtest.github.io/ApparedenGameArchive/en/"><link rel="alternate" hreflang="zh-Hant" href="https://catchtest.github.io/ApparedenGameArchive/"><link rel="alternate" hreflang="ja" href="https://catchtest.github.io/ApparedenGameArchive/ja/"><link rel="alternate" hreflang="en" href="https://catchtest.github.io/ApparedenGameArchive/en/">
-<link rel="icon" href="data:,"><link rel="stylesheet" href="assets/languages.css?v=5656590ae0ac">
-<link rel="stylesheet" href="assets/pc98.css?v=a8bab38b64b2"><script defer src="assets/pc98.js?v=5b1a6d4c7c25"></script></head>
-<body><header class="archive-header"><a class="archive-brand" href="en/">Appareden Game Archive</a>
-<nav class="archive-nav" aria-label="Archive navigation"><a href="en/" aria-current="page">Home</a><a href="en/flow/">Script &amp; dialogue</a><a href="en/maps/">Maps</a><a href="en/protagonists/">Main characters</a><a href="en/enemies/">Enemies</a><a href="en/equipment/">Equipment</a><a href="en/items/">Items</a><a href="en/spells/">Zen spells</a><a href="en/gallery/">Gallery</a></nav><details class="site-languages"><summary aria-label="Site language">English</summary><nav aria-label="Site language"><a href="./" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a><a href="./ja/" lang="ja" hreflang="ja">日本語</a><a href="./en/" lang="en" hreflang="en" aria-current="page">English</a></nav></details></header>
-<main><h1>Appareden: The Sacrosanct Dragon</h1><p class="archive-intro">Explore dialogue, maps, characters, items, and artwork extracted from the PC-9801 game with the 46 OkuMen English patch.</p>
-<figure class="archive-title"><img src="assets/pc98/f3cd5c770897865eee9cc40b7874da109a890f946e7328e43394cfc958d22e94.webp" width="640" height="400" alt="Appareden: The Sacrosanct Dragon"></figure><ul class="archive-links"><li><a href="en/flow/">Script &amp; dialogue</a><span>Follow the main story in chapter order or browse all dialogue by scene.</span></li><li><a href="en/maps/">Maps</a><span>World maps and local scenes rendered from the PC-9801 map and tileset files.</span></li><li><a href="en/protagonists/">Main characters</a><span>The main characters&#x27; in-game names and portraits.</span></li><li><a href="en/enemies/">Enemies</a><span>Enemy names from the PC-9801 battle data.</span></li><li><a href="en/equipment/">Equipment</a><span>Equipment records extracted from the PC-9801 game.</span></li><li><a href="en/items/">Items</a><span>In-game items and their original English patch descriptions.</span></li><li><a href="en/spells/">Zen spells</a><span>Zen spells and their original English patch descriptions.</span></li><li><a href="en/gallery/">Gallery</a><span>Artwork decoded from the PC-9801 edition&#x27;s GEM files.</span></li></ul></main><footer><a href="https://46okumen.com/projects/appareden-fukuryuu-no-shou/">English game translation by 46 OkuMen, v0.9.9.2.</a></footer></body></html>
+<!DOCTYPE html>
+
+<html class="" lang="en"><head><base href=".././"/><script>document.documentElement.classList.add("js")</script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<script id="route-bootstrap">
+if(/\/maps\/(?:index\.html)?$/.test(location.pathname)){
+ const marker='#main-story=',fromURL=location.hash.startsWith(marker),key='appareden-spa-v1-main-story-pending';
+ let pending;
+ try{pending=JSON.parse(fromURL?decodeURIComponent(location.hash.slice(marker.length)):sessionStorage.getItem(key)||'null')}catch{}
+ // Consume even invalid requests before loading data, so reload/back stays passive.
+ if(fromURL){try{history.replaceState(history.state,'',location.href.split('#')[0])}catch{}}
+ try{sessionStorage.removeItem(key)}catch{}
+ if(pending&&(fromURL||pending.url===location.href)&&typeof pending.version==='string'&&
+    Number.isInteger(pending.beat)&&pending.beat>=0&&Number.isInteger(pending.line)&&pending.line>=0&&typeof pending.showIntro==='boolean'){
+  window.APPARE_STORY_PENDING=pending;
+  document.documentElement.classList.add('opening-handoff');
+ }
+}
+</script>
+<title>Appareden: The Sacrosanct Dragon Game Archive</title><link href="data:," rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Math&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Boku&amp;display=swap&amp;text=%E5%A4%A9%E6%99%B4%E5%82%B3%E9%81%8A%E6%88%B2%E8%B3%87%E6%96%99%E7%AB%99" rel="stylesheet"/>
+<link href="assets/components.css?v=e4fc1bd01d8f" rel="stylesheet"/><link href="assets/site.css?v=661c8707034a" rel="stylesheet"/>
+<meta content="Explore the characters, story, and maps of Appareden: The Sacrosanct Dragon. Find shop inventory, equipment sources, Zen spells, and game formulas." name="description"/><meta content="index,follow" name="robots"/><link href="https://catchtest.github.io/ApparedenGameArchive/en/" rel="canonical"/><meta content="Appareden: The Sacrosanct Dragon Game Archive" property="og:title"/><meta content="Explore the characters, story, and maps of Appareden: The Sacrosanct Dragon. Find shop inventory, equipment sources, Zen spells, and game formulas." property="og:description"/><meta content="https://catchtest.github.io/ApparedenGameArchive/en/" property="og:url"/><meta content="website" property="og:type"/><meta content="en_US" property="og:locale"/><meta content="天晴傳－伏龍之章 遊戲資料站" property="og:site_name"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Appareden: The Sacrosanct Dragon Game Archive","description":"Explore the characters, story, and maps of Appareden: The Sacrosanct Dragon. Find shop inventory, equipment sources, Zen spells, and game formulas.","url":"https://catchtest.github.io/ApparedenGameArchive/en/","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Appareden: The Sacrosanct Dragon Game Archive"}}</script><link href="./assets/languages.css?v=2a0b6bcb1824" rel="stylesheet"/><script defer="" src="./assets/language-links.js?v=ddd3ceffdad1"></script><script defer="" src="./assets/terms/en.js?v=51c79369253c"></script><script defer="" src="./assets/terms/common.js?v=713e775b390f"></script><link href="https://catchtest.github.io/ApparedenGameArchive/" hreflang="zh-Hant" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/ja/" hreflang="ja" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/en/" hreflang="en" rel="alternate"/></head>
+<body class="home-mode">
+<div class="app">
+<aside id="sidebar">
+<button aria-controls="sidebar" aria-expanded="true" aria-label="Hide Sidebar" class="sidebar-toggle" id="toggle-sidebar" title="Hide Sidebar">‹</button>
+<a aria-label="Return to Home" class="brand" href="en/"><strong>Appareden</strong><span>Game Archive</span></a>
+<dl class="home-sidebar-info" id="home-info">
+<dt>Original Title</dt><dd>Appareden: Fukuryū no Shō</dd>
+<dt>Developer</dt><dd>TGL（Technical Group Laboratory）</dd>
+<dt>Release Date</dt><dd>December 8, 1995</dd>
+<dt>Original Platform</dt><dd>NEC PC-9801</dd>
+<dt>Genre</dt><dd>Turn-based RPG</dd>
+<dt>Traditional Chinese Edition</dt><dd>January 15, 1997 · DOS</dd>
+<dt>Chinese Edition Publisher</dt><dd>Songgang Computer</dd>
+<dt>Site Creator</dt><dd>Hsiao Yun</dd>
+</dl>
+<nav aria-label="Categories" hidden="" id="side-filters"></nav>
+</aside>
+<div class="workspace">
+<header class="top-banner"><nav aria-label="Main Navigation" id="main-nav"><a aria-current="false" class="static-link" href="en/flow/">Walkthrough</a><a aria-current="false" class="static-link" href="en/maps/">Maps</a><a aria-current="false" class="static-link" href="en/protagonists/">Main Characters</a><a aria-current="false" class="static-link" href="en/enemies/">Enemies</a><a aria-current="false" class="static-link" href="en/equipment/">Equipment</a><a aria-current="false" class="static-link" href="en/items/">Items</a><a aria-current="false" class="static-link" href="en/shops/">Shops</a><a aria-current="false" class="static-link" href="en/spells/">Zen Spells</a><a aria-current="false" class="static-link" href="en/formula/">Formulas</a><a aria-current="false" class="static-link" href="en/gallery/">Gallery</a><a aria-current="false" class="static-link" href="en/bugs/">Bugs</a><a aria-current="false" class="static-link" href="en/save-editor/">Save Editor</a></nav><details class="site-languages"><summary aria-label="Site language" lang="en"><svg aria-hidden="true" fill="none" focusable="false" height="16" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9"></circle><ellipse cx="12" cy="12" rx="4" ry="9"></ellipse><path d="M3 12h18"></path></svg><span lang="en">English</span></summary><nav aria-label="Site language" lang="en"><a href="./" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a><a href="./ja/" hreflang="ja" lang="ja">日本語</a><a aria-current="page" href="./en/" hreflang="en" lang="en">English</a></nav></details></header>
+<div class="page-heading"><div class="heading-copy"><h1 id="page-title">Home</h1><nav aria-label="Content Tabs" hidden="" id="tabs"></nav></div><div class="quick-search" hidden="" id="quick-search"><input aria-label="Quick Search" class="requires-js" id="query" placeholder="Quick Search" type="search"/><button aria-label="Clear Search" hidden="" id="clear-query" title="Clear Search" type="button">×</button></div></div>
+<div class="toolbar" hidden=""><select aria-label="Category Filter" class="requires-js" id="filter"></select><select aria-label="Results per Page" class="requires-js" id="size"><option value="48">48 per Page</option><option selected="" value="96">96 per Page</option><option value="192">192 per Page</option></select><span id="status" role="status"></span></div>
+<noscript>此頁已提供靜態內容；啟用 JavaScript 可使用搜尋、篩選、圖片放大與詳細資訊。</noscript><main aria-label="Archive Content" data-kind="home" id="content" tabindex="-1"><section class="home-panel"><div class="home-hero"><div class="home-picture"><img alt="Original Appareden Title Screen" class="home-scene" decoding="async" loading="eager" src="assets/media/images/ORTITLE.webp"/><p class="home-subtitle">Game Archive</p></div><nav aria-label="Game Options" class="home-game-menu"><button class="home-story-option home-start-game" data-story-choice="start" type="button">Start Game</button><button class="home-story-option home-continue-game" data-story-choice="resume" type="button">Continue</button></nav></div></section></main>
+<footer hidden=""><div aria-label="Page Numbers" id="pages"></div><label>Go to <input aria-label="Go to Page" class="requires-js" id="jump" min="1" type="number"/> Page</label></footer>
+</div>
+</div>
+<div hidden="" id="runtime-error" role="alert"></div>
+<script id="static-page-route">window.PAGE_ROUTE={"section":"首頁"};</script><script defer="" src="assets/nav-scrollbar.js?v=c7f1723bc366"></script><script data-appare-loader="" defer="" src="assets/loader.js?v=ef20109611a0"></script>
+</body></html>

@@ -10,7 +10,7 @@
 
 《天晴傳－伏龍之章》是日本 **TGL（Technical Group Laboratory）** 開發的回合制角色扮演遊戲，日文原版平台為 **NEC PC-9801**，繁體中文 DOS 版由 **松崗電腦** 代理發行。
 
-繁體中文 DOS 版整理幻斗與夥伴的冒險流程、各地事件及戰鬥資料。三版共用主線章節與對話順序。日文與英文 PC-9801 版可按章閱讀各版原文，也收錄遊戲原檔的地圖、人物、裝備、道具、法術與圖像。英文遊戲譯文由 [46 OkuMen](https://46okumen.com/projects/appareden-fukuryuu-no-shou/) 製作。
+三個語系共用 DOS 版的資料、地圖、畫面和劇情播放器。日文與英文版提供翻譯後的介面、攻略與資料說明，並按場景和訊息編號載入 PC-9801 原版劇情及 NPC 台詞。存檔修改器支援 DOS 版存檔。英文遊戲譯文由 [46 OkuMen](https://46okumen.com/projects/appareden-fukuryuu-no-shou/) 製作。
 
 ## 繁體中文 DOS 版內容
 
