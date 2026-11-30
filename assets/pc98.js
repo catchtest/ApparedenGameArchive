@@ -10,7 +10,8 @@ if (location.protocol === 'file:') {
 
 const search = document.querySelector('.archive-search');
 if (search) {
-  const items = [...document.querySelectorAll('[data-filter-item]')].map(element => ({
+  const itemSelector = ':is(.archive-links > li, .archive-dialogue li, .archive-gallery > figure, tbody > tr)';
+  const items = [...document.querySelectorAll(itemSelector)].map(element => ({
     element, text: normalize(element.textContent), kind: element.dataset.kind,
   }));
   const groups = document.querySelectorAll('[data-filter-group]');
@@ -30,7 +31,7 @@ if (search) {
       item.element.hidden = !matches;
       count += Number(matches);
     }
-    for (const group of groups) group.hidden = !group.querySelector('[data-filter-item]:not([hidden])');
+    for (const group of groups) group.hidden = !group.querySelector(`${itemSelector}:not([hidden])`);
     document.querySelector('.archive-empty').hidden = count > 0;
   }
 
