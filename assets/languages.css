@@ -1,0 +1,38 @@
+.site-languages {
+  position: relative;
+  flex: 0 0 auto;
+  align-self: center;
+  margin: 0 .5rem;
+  color: #dcc48f;
+  font-size: .875rem;
+  line-height: 1.35;
+  z-index: 3;
+}
+.site-languages summary {
+  cursor: pointer;
+  white-space: nowrap;
+  padding: .5rem .55rem;
+  border-radius: .3rem;
+}
+.site-languages summary:hover,
+.site-languages a:hover { background: #25364d; }
+.site-languages summary:focus-visible,
+.site-languages a:focus-visible { outline: 2px solid #dcc48f; outline-offset: 2px; }
+.site-languages nav {
+  position: absolute;
+  inset: calc(100% + .25rem) 0 auto auto;
+  min-width: max-content;
+  background: #151b26;
+  border: 1px solid #415571;
+  border-radius: .35rem;
+  padding: .25rem;
+  box-shadow: 0 6px 16px #0006;
+}
+.site-languages nav a {
+  display: block;
+  padding: .45rem .8rem;
+  color: #e8e7dd;
+  text-decoration: none;
+  border-radius: .2rem;
+}
+.site-languages nav a[aria-current] { color: #dcc48f; }
