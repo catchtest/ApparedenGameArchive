@@ -13,7 +13,7 @@
 <link href="../assets/components.css?v=e4fc1bd01d8f" rel="stylesheet"/>
 <link href="../assets/site.css?v=71839c6936e6" rel="stylesheet"/>
 <link href="save_editor.css?v=cdbfb14047a4" rel="stylesheet"/>
-<link href="../assets/languages.css?v=d379c6190e51" rel="stylesheet"/><script defer="" src="../assets/language-links.js?v=ddd3ceffdad1"></script><script defer="" src="../assets/terms/ja.js?v=9232a614b074"></script><script defer="" src="../assets/terms/common.js?v=713e775b390f"></script><link href="https://catchtest.github.io/ApparedenGameArchive/ja/save-editor/" rel="canonical"/><link href="https://catchtest.github.io/ApparedenGameArchive/save-editor/" hreflang="zh-Hant" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/ja/save-editor/" hreflang="ja" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/en/save-editor/" hreflang="en" rel="alternate"/></head>
+<link href="../assets/languages.css?v=d379c6190e51" rel="stylesheet"/><script defer="" src="../assets/language-links.js?v=ddd3ceffdad1"></script><script defer="" src="../assets/terms/ja.js?v=8771b2e6c005"></script><script defer="" src="../assets/terms/common.js?v=713e775b390f"></script><link href="https://catchtest.github.io/ApparedenGameArchive/ja/save-editor/" rel="canonical"/><link href="https://catchtest.github.io/ApparedenGameArchive/save-editor/" hreflang="zh-Hant" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/ja/save-editor/" hreflang="ja" rel="alternate"/><link href="https://catchtest.github.io/ApparedenGameArchive/en/save-editor/" hreflang="en" rel="alternate"/></head>
 <body class="save-editor-mode sidebar-hidden">
 <div class="app">
 <div class="workspace">
@@ -105,7 +105,7 @@
 </div>
 <section aria-label="キャラクターの編集項目" id="panel-party">
 <section class="se-section" data-edit-group="stats">
-<div class="se-section-heading"><h3 class="acquisition-sources-title">キャラクターと人生</h3><div class="se-actions"><button id="btn-slot-heal" type="button">回復・復活</button><button id="btn-slot-max-stats" type="button">最大レベル・能力強化</button></div></div>
+<div class="se-section-heading"><h3 class="acquisition-sources-title">キャラクターとHP</h3><div class="se-actions"><button id="btn-slot-heal" type="button">回復・復活</button><button id="btn-slot-max-stats" type="button">最大レベル・能力強化</button></div></div>
 <div class="se-actions">現在の状態：<span id="char-status"></span><button id="btn-slot-clear-status" type="button">状態異常を解除</button></div>
 <div class="se-input-row"><div class="se-form-group acquisition-fact"><label for="char-level">心格（レベル）</label><input class="se-input" id="char-level" max="99" min="1" required="" step="1" title="レベルを変更すると、業はそのレベルの必要値に設定されます。" type="number"/></div>
 <div class="se-form-group acquisition-fact"><label for="char-karma">業</label><input class="se-input" id="char-karma" max="2132453" min="0" required="" step="1" type="number"/></div>
@@ -122,14 +122,14 @@
 <div class="se-form-group acquisition-fact"><label for="char-vigor">気力</label><input class="se-input" id="char-vigor" max="999" min="0" required="" step="1" type="number"/></div>
 <div class="se-form-group acquisition-fact"><label for="char-agi">素早さ</label><input class="se-input" id="char-agi" max="999" min="0" required="" step="1" type="number"/></div>
 <div class="se-form-group acquisition-fact"><label for="char-luck">幸運</label><input class="se-input" id="char-luck" max="999" min="0" required="" step="1" type="number"/></div>
-<div class="se-form-group acquisition-fact"><label for="char-learning" title="アップグレード時に新しい呪文を学習するかどうかの決定は、レベルと知力とは異なります。">法術習得能力</label><input class="se-input" id="char-learning" max="999" min="0" required="" step="1" type="number"/></div></div>
+<div class="se-form-group acquisition-fact"><label for="char-learning" title="レベルアップ時に新しい法術を覚えるかどうかを決める値。レベルや知力とは別の能力値。">法術習得能力</label><input class="se-input" id="char-learning" max="999" min="0" required="" step="1" type="number"/></div></div>
 </section>
 <section class="se-section" data-edit-group="stats"><h3 class="acquisition-sources-title">永続アイテムによる補正</h3>
-<div class="se-input-row"><div class="se-form-group acquisition-fact"><label for="char-bonus-hp">命のリンゴ・体力</label><input class="se-input" id="char-bonus-hp" max="9999" min="0" required="" step="1" type="number"/></div>
-<div class="se-form-group acquisition-fact"><label for="char-bonus-mp">知恵のリンゴ · マナ</label><input class="se-input" id="char-bonus-mp" max="9999" min="0" required="" step="1" type="number"/></div>
-<div class="se-form-group acquisition-fact"><label for="char-bonus-str">龍の骨・手首の強さ</label><input class="se-input" id="char-bonus-str" max="999" min="0" required="" step="1" type="number"/></div>
-<div class="se-form-group acquisition-fact"><label for="char-bonus-agi">キリンの骨 · 速度</label><input class="se-input" id="char-bonus-agi" max="999" min="0" required="" step="1" type="number"/></div>
-<div class="se-form-group acquisition-fact"><label for="char-bonus-wis">ハクタクの骨 · 直莉</label><input class="se-input" id="char-bonus-wis" max="999" min="0" required="" step="1" type="number"/></div></div>
+<div class="se-input-row"><div class="se-form-group acquisition-fact"><label for="char-bonus-hp">命のリンゴ・HP</label><input class="se-input" id="char-bonus-hp" max="9999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-bonus-mp">知恵のリンゴ・MP</label><input class="se-input" id="char-bonus-mp" max="9999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-bonus-str">龍の骨・腕力</label><input class="se-input" id="char-bonus-str" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-bonus-agi">キリンの骨・素早さ</label><input class="se-input" id="char-bonus-agi" max="999" min="0" required="" step="1" type="number"/></div>
+<div class="se-form-group acquisition-fact"><label for="char-bonus-wis">ハクタクの骨・知力</label><input class="se-input" id="char-bonus-wis" max="999" min="0" required="" step="1" type="number"/></div></div>
 </section>
 <section class="se-section" data-edit-group="equipment" hidden="">
 <div class="se-section-heading"><h3 class="acquisition-sources-title">現在の装備</h3></div>
