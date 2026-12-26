@@ -66,7 +66,7 @@
 </div><div class="se-items-filter-bar"><label for="inventory-kind">物品類別</label><select id="inventory-kind"><option value="items">道具</option><option value="equips">裝備</option></select></div>
 <section id="panel-items">
 <div class="se-items-filter-bar">
-<input aria-label="搜尋道具" class="se-search-input" id="item-search" placeholder="搜尋道具名稱或說明" type="search"/>
+<input aria-label="搜尋道具" aria-keyshortcuts="/" class="se-search-input" id="item-search" placeholder="搜尋道具名稱或說明" type="search"/>
 <select aria-label="道具分類" id="item-category-filter"><option value="">全部分類</option><option value="回復">回復</option><option value="支援">支援</option><option value="攻擊">攻擊</option><option value="移動">移動</option><option value="特殊">特殊</option></select>
 <span class="se-muted" id="item-results" role="status"></span>
 <div class="se-actions"><button onclick="window.fillAllItems(99)" type="button">全部各 99 個</button><button onclick="window.fillAllItems(0)" type="button">全部清空</button></div></div>
@@ -74,7 +74,7 @@
 </section>
 <section hidden id="panel-equips">
 <div class="se-items-filter-bar">
-<input aria-label="搜尋裝備" class="se-search-input" id="equip-search" placeholder="搜尋裝備名稱" type="search"/>
+<input aria-label="搜尋裝備" aria-keyshortcuts="/" class="se-search-input" id="equip-search" placeholder="搜尋裝備名稱" type="search"/>
 <select aria-label="裝備部位" id="equip-slot-filter"><option value="">全部部位</option><option value="武器">武器</option><option value="防具">防具</option><option value="足袋">足袋</option><option value="頭巾">頭巾</option><option value="護手">護手</option><option value="御守">御守</option></select>
 <span class="se-muted" id="equip-results" role="status"></span>
 </div>
@@ -173,7 +173,7 @@
 </div>
 </template>
 <script src="editor-data.js?v=586bcce622e1"></script>
-<script src="../assets/nav-scrollbar.js?v=0c7a5563f987"></script>
+<script src="../assets/nav-scrollbar.js?v=5c6d99654de2"></script>
 <script src="../assets/records.js?v=0c36a66d06a4"></script>
 <script src="save_editor.js?v=2b1d0730d1ad"></script>
 </body>

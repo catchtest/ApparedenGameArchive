@@ -66,7 +66,7 @@
 </div><div class="se-items-filter-bar"><label for="inventory-kind">アイテムカテゴリー</label><select id="inventory-kind"><option value="items">アイテム</option><option value="equips">装備</option></select></div>
 <section id="panel-items">
 <div class="se-items-filter-bar">
-<input aria-label="アイテムを検索" class="se-search-input" id="item-search" placeholder="アイテム名や説明で検索" type="search"/>
+<input aria-keyshortcuts="/" aria-label="アイテムを検索" class="se-search-input" id="item-search" placeholder="アイテム名や説明で検索" type="search"/>
 <select aria-label="アイテムカテゴリー" id="item-category-filter"><option value="">すべてのカテゴリー</option><option value="回復">回復</option><option value="支援">補助</option><option value="攻擊">攻撃</option><option value="移動">移動</option><option value="特殊">特殊</option></select>
 <span class="se-muted" id="item-results" role="status"></span>
 <div class="se-actions"><button onclick="window.fillAllItems(99)" type="button">すべて99個にする</button><button onclick="window.fillAllItems(0)" type="button">すべて消去</button></div></div>
@@ -74,7 +74,7 @@
 </section>
 <section hidden="" id="panel-equips">
 <div class="se-items-filter-bar">
-<input aria-label="装備を検索" class="se-search-input" id="equip-search" placeholder="装備名で検索" type="search"/>
+<input aria-keyshortcuts="/" aria-label="装備を検索" class="se-search-input" id="equip-search" placeholder="装備名で検索" type="search"/>
 <select aria-label="装備部位" id="equip-slot-filter"><option value="">すべての部位</option><option value="武器">武器</option><option value="防具">防具</option><option value="足袋">足袋</option><option value="頭巾">頭巾</option><option value="護手">手甲</option><option value="御守">お守り</option></select>
 <span class="se-muted" id="equip-results" role="status"></span>
 </div>
@@ -172,7 +172,7 @@
 </div>
 </template>
 <script src="editor-data.js?v=586bcce622e1"></script>
-<script src="../assets/nav-scrollbar.js?v=0c7a5563f987"></script>
+<script src="../assets/nav-scrollbar.js?v=5c6d99654de2"></script>
 <script src="../assets/records.js?v=0c36a66d06a4"></script>
 <script src="save_editor.js?v=2b1d0730d1ad"></script>
 </body>
