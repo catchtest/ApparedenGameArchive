@@ -10,7 +10,7 @@
         <select class="se-select" id="char-equip-${a}">
           ${m}
         </select>
-      `;const g=d.querySelector("select");g.onchange=u=>{f(e+44+a*2,parseInt(u.target.value,10)),X(e)},t.appendChild(d)}}function Y(e){const n=o("slot-spells-container");n.innerHTML="";const t=i(e),a=le(t),r=window.SE_DATA.skills.filter(c=>c.player_id===t),s={};a.forEach(c=>{var l;return(s[l=c.element||"其他"]||(s[l]=[])).push(c)});for(const[c,l]of Object.entries(s)){const d=document.createElement("div");let m="";l.forEach(g=>{const u=i(e+56+g.id*2)===1;m+=`
+      `;const g=d.querySelector("select");g.onchange=u=>{f(e+44+a*2,parseInt(u.target.value,10)),X(e)},t.appendChild(d)}}function Y(e){const n=o("slot-spells-container");n.innerHTML="";const t=i(e),a=le(t),r=window.SE_DATA.skills.filter(c=>c.player_id===t),s={};a.forEach(c=>(s[c.element||"其他"]||=[]).push(c));for(const[c,l]of Object.entries(s)){const d=document.createElement("div");let m="";l.forEach(g=>{const u=i(e+56+g.id*2)===1;m+=`
           <label class="se-spell-item">
             <input type="checkbox" data-spell-id="${g.id}" ${u?"checked":""}>
             <span>${g.name} <small>(${g.mp} MP)</small></span>
